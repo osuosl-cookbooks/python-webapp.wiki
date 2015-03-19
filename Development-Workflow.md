@@ -60,7 +60,7 @@ When you are done with a machine, you can destroy it. This is especially importa
 
 `$ kitchen destroy dev`
 
-### Writing a Chefspec Unit Test                                                   
+# Writing a Chefspec Unit Test                                                   
 At its most basic, a chefspec test is a test that chef ran the command(s) you wanted it to run.
 
 Chefspec tests are useful in that they make sure your Light Weight Resource Provider continues to have the functionality you intend it to have as the project grows.
