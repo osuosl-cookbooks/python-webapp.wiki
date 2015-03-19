@@ -2,7 +2,7 @@ This cookbook will use [Test-Driven Development](http://en.wikipedia.org/wiki/Te
 
 This means that every new feature should be preceded by tests that test for the existence of the feature. Don't implement a Flask LWRP unless you test for the sucess of a Flask LWRP!
 
-## Writing Serverspec tests
+# Writing Serverspec integration tests
 
 At its most basic, a serverspec test is a test that whatever you wanted to happen to your system happened to it. 
 
