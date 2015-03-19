@@ -60,5 +60,43 @@ When you are done with a machine, you can destroy it. This is especially importa
 
 `$ kitchen destroy dev`
 
+### Writing a Chefspec Unit Test                                                   
+At its most basic, a chefspec test is a test that chef ran the command(s) you wanted it to run.
 
+Chefspec tests are useful in that they make sure your Light Weight Resource Provider continues to have the functionality you intend it to have as the project grows.
 
+Chefspec tests live in `spec/unit/` and are called `feature_spec.rb`.
+
+To run your unit tests simply run:
+
+`$ rspec`
+
+[Chefspec home page & docs](https://sethvargo.github.io/chefspec/)
+
+## Abstract Example
+```
+require 'chefspec'
+
+describe 'example::default' do
+  let(:chef_run) { ChefSpec::SoloRunner.converge(described_recipe) }
+
+  it 'does something' do
+    expect(chef_run).to ACTION_RESOURCE(NAME)
+  end
+end
+```
+The above abstract example comes straight from the Chefspec docs.
+
+## Less Abstract Example :: install apache2
+```
+require 'chefspec'
+
+describe 'example::default' do
+  let(:chef_run) { ChefSpec::SoloRunner.converge(described_recipe) }
+
+  it 'does something' do
+    expect(chef_run).to install_package('apache2') 
+  end
+end
+```
+This test is asserting that the Chef run will have a package resource with the name apache2 with an action of install.
