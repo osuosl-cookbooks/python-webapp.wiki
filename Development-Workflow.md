@@ -8,7 +8,7 @@ To run all of the tests included in the project, including style tests that make
 
 The Rake commands you'll want to use the most are:
 
-`$ rake openstack # this runs style, unit, and integration tests using Openstack`
+`$ rake cloud # this runs style, unit, and integration tests using Openstack`
 
 `$ rake # this runs style, unit, and integration tests using Vagrant`
 
